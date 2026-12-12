@@ -22,7 +22,6 @@
 - [AI Agent Skills](#-ai-agent-skills)
 - [Audio Support](#-audio-support)
 - [Cloud Deployment](#-cloud-deployment)
-- [License](#-license)
 
 ---
 
@@ -243,8 +242,4 @@ Ready-to-use deployment configs in `cloud-deployments/`:
 | OpenShift | OpenShift manifest |
 | Hugging Face Spaces | Space config |
 
----
 
-## 📄 License
-
-MIT — © [Mintplex Labs](https://mintplexlabs.com)
